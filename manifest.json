@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "airac_date": "2026-05-01",
+  "release_notes": "Version initiale \u2014 15 a\u00e9rodromes, 32 pistes \u2014 Source Jeppesen via ForeFlight EFB",
+  "checksum_sha256": "d1bae2adde57d8369f9d484c711d4838524ca467044e950d632255a53622f15a",
+  "mandatory": false,
+  "generated_at": "2026-05-01T00:00:00Z",
+  "data_file": "runway_data.json",
+  "airports": [
+    "NFFN",
+    "NFNA",
+    "NLWW",
+    "NSFA",
+    "NVSS",
+    "NVVV",
+    "NWWA",
+    "NWWD",
+    "NWWE",
+    "NWWK",
+    "NWWL",
+    "NWWM",
+    "NWWR",
+    "NWWV",
+    "NWWW"
+  ],
+  "stats": {
+    "total_airports": 15,
+    "total_runways": 32
+  }
+}
